@@ -1,0 +1,118 @@
+# ============================================================
+#  MT4持仓助手 —— GitHub 上传白名单
+#  仓库根 = MT4 数据文件夹
+#  规则：默认「全部排除」，只有下面用 ! 明确放行的才会进仓库
+#  （白名单模式：漏放行=文件静默消失，所以每次改动后都要实测验证）
+# ============================================================
+
+# ---------- 第 0 层：根目录，先全部排除 ----------
+*
+!.gitignore
+!.gitattributes
+!LICENSE
+
+# ---------- 第 1 层：根目录只放行这两个文件夹 ----------
+!MQL4/
+!MQL4/**
+!templates/
+!templates/**
+
+# ============================================================
+#  MQL4/
+# ============================================================
+# 先关掉 MQL4 下所有子目录，再逐个打开
+MQL4/*
+!MQL4/Experts/
+!MQL4/Experts/**
+!MQL4/Indicators/
+!MQL4/Indicators/**
+!MQL4/Libraries/
+!MQL4/Libraries/**
+!MQL4/Scripts/
+!MQL4/Scripts/**
+!MQL4/Include/
+!MQL4/Include/**
+
+# ---------- MQL4/Experts：只留「MT4持仓助手」这一个文件夹 ----------
+MQL4/Experts/*
+!MQL4/Experts/MT4持仓助手/
+!MQL4/Experts/MT4持仓助手/**
+#（按决定：Experts 顶层的其它文件一律不上传）
+
+# ---------- MQL4/Indicators ----------
+MQL4/Indicators/*
+
+# 1) Custom 文件夹本身要放行
+!MQL4/Indicators/Custom/
+
+# 2) Custom 下先全部关掉，再只打开这两个文件夹
+MQL4/Indicators/Custom/*
+!MQL4/Indicators/Custom/Favorites/
+!MQL4/Indicators/Custom/Favorites/**
+!MQL4/Indicators/Custom/Favorites2/
+!MQL4/Indicators/Custom/Favorites2/**
+
+# 3) Custom 顶层里 EA 直接 iCustom 调用的 8 个指标（单个放行）
+!MQL4/Indicators/Custom/MBFX Timing.ex4
+!MQL4/Indicators/Custom/OscillationBreakout.ex4
+!MQL4/Indicators/Custom/SSL (eAverages + ns).ex4
+!MQL4/Indicators/Custom/XU v4-Breakout.ex4
+!MQL4/Indicators/Custom/XU v6-Breakout.ex4
+!MQL4/Indicators/Custom/bstrend-indicator.ex4
+!MQL4/Indicators/Custom/供需区域图形显示.ex4
+!MQL4/Indicators/Custom/震荡突破.ex4
+
+# 4) Indicators/MT4PositionHelper 整个文件夹
+#    （按你的决定整folder放行；你已把 Tick_K_ind_v1.6.ex4 复制到这里）
+!MQL4/Indicators/MT4PositionHelper/
+!MQL4/Indicators/MT4PositionHelper/**
+
+# 5) Indicators 顶层 EA 用到的散装指标（单个放行）
+!MQL4/Indicators/Bands.ex4
+!MQL4/Indicators/ZigZag.ex4
+!MQL4/Indicators/震荡突破.ex4
+!MQL4/Indicators/! Percentage Price Oscillator (mtf).ex4
+!MQL4/Indicators/! dz adx trend - avgs smoothed (mtf + alerts + arrows + divergence + btn).ex4
+!MQL4/Indicators/! heiken ashi (mtf + alerts + btn).ex4
+!MQL4/Indicators/!! SuperTrend nrp new format (mtf + arrows + alerts + candles + btn).ex4
+!MQL4/Indicators/!!!Trend envelopes v2.02 averages (mtf + alerts + candles).ex4
+!MQL4/Indicators/Alpha trend bands (mtf +arrows + candles + alerts).ex4
+!MQL4/Indicators/PZ_SwingTrading.ex4
+!MQL4/Indicators/avgs z - score (mtf + alerts + arrows).ex4
+!MQL4/Indicators/candles(+variations+BT)1.1.ex4
+!MQL4/Indicators/MHDMT_GRAY_BELT.ex4
+!MQL4/Indicators/MHDMT_XMA.ex4
+!MQL4/Indicators/MHDMT_ZT多空买入提示.ex4
+!MQL4/Indicators/Waddah_Attar_Explosion.ex4
+!MQL4/Indicators/Waddah_Attar_Explosion.mq4
+
+# 6) Market 里 EA 用到的 1 个
+!MQL4/Indicators/Market/
+MQL4/Indicators/Market/*
+!MQL4/Indicators/Market/AW Turtles Indicator.ex4
+
+# ---------- MQL4/Libraries ----------
+MQL4/Libraries/*
+!MQL4/Libraries/ATS.dll
+!MQL4/Libraries/ATSUtils.dll
+!MQL4/Libraries/AdvancedNotificationsLib.dll
+!MQL4/Libraries/dynamicZone.dll
+
+# ---------- MQL4/Scripts：整体上传，只排除 Examples ----------
+MQL4/Scripts/Examples/
+
+# ---------- MQL4/Include：只放 WinUser32.mqh ----------
+MQL4/Include/*
+!MQL4/Include/WinUser32.mqh
+
+# ============================================================
+#  全局小排除（写在最后，优先级最高）
+# ============================================================
+.megaignore
+desktop.ini
+mqlcache.dat
+Thumbs.db
+*.lnk
+*.pyc
+__pycache__/
+*.htm

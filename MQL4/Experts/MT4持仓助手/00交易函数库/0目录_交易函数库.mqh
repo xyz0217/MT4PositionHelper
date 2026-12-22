@@ -1,0 +1,18 @@
+﻿//+------------------------------------------------------------------+
+#include "挂单函数库.mqh"
+#include "开仓函数库.mqh"
+#include "平仓函数库.mqh"
+#include "平仓一单.mqh"
+#include "删挂单.mqh"
+#include "止损止盈\14鼠标修改止盈止损.mqh"
+#include "止损止盈\删除止损止盈.mqh"
+#include "止损止盈\15移动止损.mqh"
+#include "止损止盈\修改检查与订单排除.mqh"
+#include "止损止盈\03快捷操作止盈止损.mqh"
+#include "止损止盈\03快捷操作保本.mqh"
+#include "止损止盈\36止盈止损.mqh"
+#include "41关键点改价\41关键点单击修改止盈止损.mqh"
+#include "41关键点改价\41关键点移动修改3价.mqh"
+#include "27斐波那契挂单.mqh"
+#include "订单交易相关其他.mqh"
+//

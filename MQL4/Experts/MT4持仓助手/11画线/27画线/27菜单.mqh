@@ -1,0 +1,106 @@
+﻿//
+void menu27()
+  {
+   int inx = 27;
+   string p2 = p + "27_";
+   if(!B[inx])
+     {
+      del(p2);
+      return;
+     }
+   double w = 10;
+   double h = gh, x = X[inx], y = Y[inx],  x1 = x;
+   Edit(B[inx],  p2 + "x", "r",  "关闭", x, y,  h, h);  //Wingdings
+   Edit(B[inx], p2 + "m", "27 画线", "", x + d(h), y, w - h, h);
+   xm(27);
+   y += d(h);
+   w = 3;
+   Edit(B[inx], p2 + "dep1", "深度", "", x, y, w, h);
+   x += d(w);
+   w = 2.5;
+   Edit(B[inx], p2 + "dep", is(a27dep), "ZigZag深度参数", x, y, w, h, false);
+   x += d(w);
+   w = 4;
+   Edit(B[inx], p2 + "dep2", "根K线", "ZigZag深度参数", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 8;
+   Edit(B[inx], p2 + "01", "扩展线", "", x, y, w, h);
+   y += d(h);
+   x = x1;
+   w = 6;
+   Edit(B[inx], p2 + "02", "趋势线1", "", x, y, w, h);
+   x += d(w);
+   w = h;
+   Edit(B[inx], p2 + "03", "2", "", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 6;
+   Edit(B[inx], p2 + "04", "平行线1", " ", x, y, w, h);
+   x += d(w);
+   w = h;
+   Edit(B[inx], p2 + "05", "2", "", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 6;
+   Edit(B[inx], p2 + "06", "线性回归", " ", x, y, w, h);
+   x += d(w);
+   w = h;
+   Edit(B[inx], p2 + "07", "2", "", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 6;
+   Edit(B[inx], p2 + "08", "标准偏差", " ", x, y, w, h);
+   x += d(w);
+   w = h;
+   Edit(B[inx], p2 + "09", "2", "", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 5;
+   Edit(B[inx], p2 + "10", "预测1", "大级别波段", x, y, w, h);
+   x += d(w);
+   w = 5;
+   Edit(B[inx], p2 + "12", "预测2", "小级别波段", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 8;
+   Edit(B[inx], p2 + "f01", "FF斐波那契", "", x, y, w, h);
+   x += d(w);
+   w = 4.5;
+   Edit(B[inx], p2 + "fibogd01", "挂单", "基于下面参数", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 8;
+   Edit(B[inx], p2 + "f02", "ZZ斐波那契", "", x, y, w, h);
+   x += d(w);
+   w = 4.5;
+   Edit(B[inx], p2 + "fibogd02", "挂单", "基于下面参数", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 8;
+   Edit(B[inx], p2 + "f03", "D1斐波那契", "以日内最高价和最低价画斐波那契\n以下面参数挂单", x, y, w, h);
+   x += d(w);
+   w = 4.5;
+   Edit(B[inx], p2 + "fibogd03", "挂单", "以日内最高价和最低价画斐波那契\n以下面参数挂单", x, y, w, h);
+   x = x1;
+   y += d(h);
+   w = 8;
+   Edit(B[inx], p2 + "fibogd04", "自画fibo开单", "自己画好后按下,以下面参数挂单", x, y, w, h);
+   x += d(w);
+   w = 4.5;
+   Edit(B[inx], p2 + "fibo00", "开仓位", "", x, y, w, h);
+   x += d(w);
+   Edit(B[inx], p2 + "fiboop", DoubleToString(fibo_op, 3), "斐波那契开仓位,默认0.618", x, y, w, h, false);
+   x = x1;
+   y += d(h);
+   Edit(B[inx], p2 + "fibo01", "止损位", "", x, y, w, h);
+   x += d(w);
+   Edit(B[inx], p2 + "fibosl", DoubleToString(fibo_sl, 3), "斐波那契止损位,默认0.618", x, y, w, h, false);
+   x += d(w);
+   Edit(B[inx], p2 + "fibo02", "止盈位", "", x, y, w, h);
+   x += d(w);
+   Edit(B[inx], p2 + "fibotp", DoubleToString(fibo_tp, 3), "斐波那契止盈位,默认0.618", x, y, w, h, false);
+   x = x1;
+   a27颜色();
+  }
+//+------------------------------------------------------------------+

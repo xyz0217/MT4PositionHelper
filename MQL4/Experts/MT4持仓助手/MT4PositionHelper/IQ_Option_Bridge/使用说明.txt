@@ -1,0 +1,2 @@
+新增 bool CheckLastTradeWinIQ()，你在 EA 中只需在目标 K 线收盘后（建议等 2~3 秒让平台结算入账）调用：
+bool isWin = CheckLastTradeWinIQ(); // true=余额增加(盈利), false=未增加(亏损/平局)
