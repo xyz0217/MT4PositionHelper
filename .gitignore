@@ -10,6 +10,7 @@
 !.gitignore
 !.gitattributes
 !LICENSE
+!README.md
 
 # ---------- 第 1 层：根目录只放行这两个文件夹 ----------
 !MQL4/
